@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request a Service · LUMINA</title>
+    <link rel="stylesheet" href="./src/style.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/request.css" />
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="request-page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">LUMINA<span>.</span></a>
+        <nav class="nav-links">
+          <a href="index.html#services">Services</a>
+          <a href="index.html#portfolio">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="request-main">
+      <div class="container">
+        <a href="index.html" class="back-link">← Back to home</a>
+        <div class="request-form-container">
+          <div
+            class="section-title"
+            style="text-align: left; margin-bottom: 2rem"
+          >
+            <span class="overline">Tell us what you need</span>
+            <h2>Request a service</h2>
+          </div>
+
+          <form id="serviceRequestForm" action="#" method="post">
+            <!-- Contact Info -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName">Full name *</label>
+                <input type="text" id="clientName" name="clientName" required />
+              </div>
+              <div class="form-group">
+                <label for="clientPhone">Phone number *</label>
+                <input
+                  type="tel"
+                  id="clientPhone"
+                  name="clientPhone"
+                  placeholder="e.g., 0547184090"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="clientEmail">Email address (optional)</label>
+              <input type="email" id="clientEmail" name="clientEmail" />
+            </div>
+
+            <!-- Service selection -->
+            <div class="form-group">
+              <label>Which service(s) do you need? *</label>
+              <div class="checkbox-group">
+                <label class="checkbox-item">
+                  <input type="checkbox" name="service" value="Photography" />
+                  Photography
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="service" value="Flyer Design" />
+                  Flyer Design
+                </label>
+                <label class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    name="service"
+                    value="Sticker Printing"
+                  />
+                  Sticker Printing
+                </label>
+                <label class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    name="service"
+                    value="Picture Frames"
+                  />
+                  Picture Frames
+                </label>
+                <label class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    name="service"
+                    value="Cloth Branding"
+                  />
+                  Cloth Branding
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="service" value="Logo Design" />
+                  Logo Design
+                </label>
+                <label class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    name="service"
+                    value="Graphic Design"
+                  />
+                  Graphic Design
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="service" value="Other" /> Other
+                </label>
+              </div>
+              <p class="note">Select all that apply</p>
+            </div>
+
+            <!-- Other service specification -->
+            <div class="form-group">
+              <label for="otherDetails">If "Other", please specify</label>
+              <input
+                type="text"
+                id="otherDetails"
+                name="otherDetails"
+                placeholder="e.g., Banner printing, video editing..."
+              />
+            </div>
+
+            <!-- Quantity / Size (conditional) -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="quantity">Estimated quantity</label>
+                <input
+                  type="text"
+                  id="quantity"
+                  name="quantity"
+                  placeholder="e.g., 50 stickers, 2 framed prints"
+                />
+              </div>
+              <div class="form-group">
+                <label for="deadline">Preferred deadline</label>
+                <input
+                  type="text"
+                  id="deadline"
+                  name="deadline"
+                  placeholder="e.g., By end of month"
+                />
+              </div>
+            </div>
+
+            <!-- Project description -->
+            <div class="form-group">
+              <label for="projectDetails">Project details *</label>
+              <textarea
+                id="projectDetails"
+                name="projectDetails"
+                placeholder="Describe what you need — colors, style, dimensions, or any specific ideas..."
+                required
+              ></textarea>
+            </div>
+
+            <!-- File upload -->
+            <div class="form-group">
+              <label>Upload reference files (optional)</label>
+              <div class="file-upload">
+                <input
+                  type="file"
+                  id="referenceFiles"
+                  name="referenceFiles"
+                  multiple
+                  accept="image/*,.pdf,.ai,.psd"
+                />
+                <p class="note" style="margin-top: 12px">
+                  Images, logos, sketches, or inspiration. Max 10MB per file.
+                </p>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="btn" style="width: 100%">
+              Send request via WhatsApp
+            </button>
+            <p class="note" style="text-align: center; margin-top: 16px">
+              We'll respond within 24 hours to confirm details.
+            </p>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 LUMINA. — photoshoot & design shop</p>
+      </div>
+    </footer>
+    <script src="./request.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+        offset: 100,
+        easing: "ease-out-quad",
+      });
+    </script>
+  </body>
+</html>
